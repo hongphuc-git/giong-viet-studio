@@ -1,5 +1,11 @@
 # Giọng Việt Studio
 
+<p align="left">
+  <a href="https://github.com/hongphuc-git/giong-viet-studio/stargazers"><img src="https://img.shields.io/github/stars/hongphuc-git/giong-viet-studio?style=flat&color=6aa6f8" alt="Stars" /></a>
+  <img src="https://img.shields.io/badge/Language-Python%20%2B%20Vue-6aa6f8?style=flat" alt="Python%20%2B%20Vue" />
+  <a href="https://github.com/hongphuc-git"><img src="https://img.shields.io/badge/Author-Hongphuc%20Nguyen-0e75b6?style=flat&logo=github" alt="Author" /></a>
+</p>
+
 Ứng dụng tạo giọng đọc tiếng Việt trên Windows: nhập kịch bản, chọn giọng tham chiếu, chỉnh tốc độ và khoảng nghỉ, xuất WAV hoặc MP3.
 
 Giao diện Vue chạy trong trình duyệt. Launcher Python phục vụ giao diện trên `127.0.0.1`; worker dùng VieNeu v3 Turbo, ONNX Runtime và FFmpeg để tạo âm thanh trên máy.
@@ -48,3 +54,8 @@ Repo chỉ chứa mã nguồn. Không kèm giọng mẫu của dự án, nội d
 ## Trạng thái
 
 Đã đóng gói giao diện và EXE. Chưa chạy kiểm thử ứng dụng theo yêu cầu của chủ dự án; xem các bước kiểm tra thủ công trong `HUONG-DAN.txt`. Chất lượng giọng phụ thuộc mẫu và kịch bản; không bảo đảm giống hoàn toàn giọng gốc.
+
+<!-- star-callout -->
+---
+
+⭐ **Ủng hộ dự án:** Nếu kho mã nguồn này hữu ích cho việc học tập hoặc công việc của bạn, hãy tặng repo một **Star** và theo dõi [@hongphuc-git](https://github.com/hongphuc-git) để cập nhật các phiên bản mới. Hoàn toàn tự nguyện — mã nguồn luôn mở cho mọi người tham khảo.
